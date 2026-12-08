@@ -2,7 +2,7 @@
 <html lang="th">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NCT WISH Project Hub</title>
+<title>NCT WISH Project Hub TH</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -30,11 +30,11 @@ header .date{color:#fff;background:#ffffff20;border-color:#ffffff80;text-shadow:
 <body>
 <header><div class="eyebrow">THAILAND FAN PROJECT DIRECTORY</div><div class="logo">NCT WISH PROJECT HUB</div><div class="sub">INTO THE WISH : Face Our WISH · BANGKOK</div><div class="date">06 FEBRUARY 2027 · IMPACT ARENA</div></header>
 <main class="wrap">
-<section class="intro"><div><h2>Donation Projects ♡</h2><p>รวมโปรเจกต์สนับสนุน NCT WISH ในประเทศไทย</p></div><div class="stat"><b id="projectCount">—</b><span>PROJECTS</span></div></section>
+<section class="intro"><div><h2>Donation Projects </h2><p>รวมโปรเจกต์สนับสนุน NCT WISH ในประเทศไทย</p></div><div class="stat"><b id="projectCount">—</b><span>PROJECTS</span></div></section>
 <section class="filters"><div class="filter-head"><b>เลือกดูตามเมมเบอร์</b><input class="search" id="search" placeholder="ค้นหาชื่อบ้าน / โปรเจกต์..."></div><div class="pills" id="filters"></div></section>
 <div class="grid" id="cards"><div class="loading">กำลังโหลดข้อมูลโปรเจกต์…</div></div>
-<p class="note">หมายเหตุ: เว็บไซต์นี้รวบรวมข้อมูลจากประกาศที่ได้รับมา ยอดเป้าหมายไม่ใช่ยอดโดเนทที่ได้รับจริง ยอดปัจจุบันจะแสดงเมื่อแอดมินอัปเดตแล้วเท่านั้น โปรดตรวจสอบรายละเอียดและช่องทางโอนจากโพสต์ต้นฉบับก่อนสนับสนุน</p>
-</main><div class="foot">Made with ♡ for NCT WISH · Thailand Project Hub · <a class="adminlink" href="admin.html">Admin</a></div>
+<p class="note">หมายเหตุ: เว็บไซต์นี้รวบรวมข้อมูลจากประกาศใน X ยอดปัจจุบันจะแสดงเมื่อแอดมินอัปเดตยอดช่วงดึกในแต่ละวัน โปรดตรวจสอบรายละเอียดและช่องทางโอนจากโพสต์ต้นฉบับเพื่อสนับสนุน</p>
+</main><div class="foot">รวบรวมโดย @Loackerjt หากข้อมูลผิดพลาดหรือต้องการให้แก้ไขใดใดสามารถทักเดมมาได้ค่ะ · Thailand Project Hub · Made with Love for NCT WISH<a class="adminlink" href="admin.html">Admin</a></div>
 <div class="modal" id="modal"><div class="panel"><button class="close" id="closeModal">×</button><div id="detail"></div></div></div>
 <script type="module">
 import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
@@ -46,7 +46,7 @@ const memberOrder=['Sion','Riku','Yushi','Jaehee','Ryo','Sakuya'];
 function orderedMembers(list=[]){return [...list].sort((a,b)=>memberOrder.indexOf(a)-memberOrder.indexOf(b));}
 let selected='ทั้งหมด',projects=[];
 const $=id=>document.getElementById(id);
-function filters(){ $('filters').innerHTML=members.map(m=>`<button class="pill ${selected===m?'active':''} ${m==='โปรเจกต์รวม'?'pair':''}" data-member="${m}">${m==='ทั้งหมด'?'All Projects':m==='โปรเจกต์รวม'?'♡ Pair Projects':display[m]}</button>`).join('');}
+function filters(){ $('filters').innerHTML=members.map(m=>`<button class="pill ${selected===m?'active':''} ${m==='โปรเจกต์รวม'?'pair':''}" data-member="${m}">${m==='ทั้งหมด'?'All Projects':m==='โปรเจกต์รวม'?'Pair Projects':display[m]}</button>`).join('');}
 function amount(v){return v==null?'รออัปเดต':Number(v).toLocaleString('en-US')+' บาท'}
 function render(){
  filters();const q=$('search').value.toLowerCase();
